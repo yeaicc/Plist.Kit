@@ -1,0 +1,53 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <LangVersion>latest</LangVersion>
+    </PropertyGroup>
+
+    <!-- NuGet Package Information -->
+    <PropertyGroup>
+        <PackageId>Plist.Kit</PackageId>
+        <Version>1.0.0</Version>
+        <Authors>yeaicc</Authors>
+        <Company>yeaicc</Company>
+        <Product>Plist.Kit</Product>
+        <Description>A lightweight .NET library for working with macOS plist files. Handles XML, binary, and ASCII formats with automatic detection. Built for my own projects but sharing in case it's useful to others.</Description>
+        <Summary>Simple .NET plist parser for XML/binary/ASCII formats</Summary>
+        <PackageTags>plist;macos;xml;binary;ascii;apple;cocoa;openstep;gnustep;parser;serializer</PackageTags>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageLicenseFile>LICENSE</PackageLicenseFile>
+        <PackageProjectUrl>https://github.com/yeaicc/Plist.Kit</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/yeaicc/Plist.Kit</RepositoryUrl>
+        <RepositoryType>git</RepositoryType>
+        <PackageIcon>Icon.png</PackageIcon>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <PackageReleaseNotes>See CHANGELOG.md for release notes</PackageReleaseNotes>
+        <Copyright>Copyright (c) 2025 yeaicc</Copyright>
+        <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+        <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <FileVersion>1.0.0.0</FileVersion>
+    </PropertyGroup>
+
+    <!-- Documentation -->
+    <PropertyGroup Condition="'$(Configuration)'=='Release'">
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <DocumentationFile>bin\$(Configuration)\$(TargetFramework)\$(AssemblyName).xml</DocumentationFile>
+    </PropertyGroup>
+
+    <!-- Package Files -->
+    <ItemGroup>
+        <None Include="..\README.md" Pack="true" PackagePath="\" />
+        <None Include="..\LICENSE" Pack="true" PackagePath="\" />
+        <None Include="Assets\Icon.png" Pack="true" PackagePath="\" />
+    </ItemGroup>
+    <ItemGroup>
+      <None Include="..\CHANGELOG.md" Pack="true" PackagePath="\" />
+    </ItemGroup>
+    <ItemGroup>
+      <Folder Include="packages\" />
+    </ItemGroup>
+
+</Project>
